@@ -1,0 +1,70 @@
+{
+ "schema": "cain42.ksr11t.exploratory.ensemble.v1",
+ "sealed": false,
+ "exploratory": true,
+ "note": "Post-seal exploratory analysis of the sealed KSR-11T rows. NOT OMEGA-sealed, not a public claim.",
+ "diag_vs_ensemble": [
+  {
+   "control": "human",
+   "n": 288,
+   "mean_diff": 0.233561,
+   "ci95": [
+    0.212567,
+    0.254555
+   ],
+   "p": 0.0,
+   "sesoi_lower_clears_0_10": true
+  },
+  {
+   "control": "restart",
+   "n": 288,
+   "mean_diff": 0.250705,
+   "ci95": [
+    0.228128,
+    0.273283
+   ],
+   "p": 0.0,
+   "sesoi_lower_clears_0_10": true
+  },
+  {
+   "control": "2x compute",
+   "n": 288,
+   "mean_diff": 0.19298,
+   "ci95": [
+    0.169953,
+    0.216006
+   ],
+   "p": 0.0,
+   "sesoi_lower_clears_0_10": true
+  },
+  {
+   "control": "human+restart ensemble (max)",
+   "n": 288,
+   "mean_diff": 0.2162,
+   "ci95": [
+    0.196006,
+    0.236394
+   ],
+   "p": 0.0,
+   "sesoi_lower_clears_0_10": true
+  },
+  {
+   "control": "human+restart+2x ensemble (max)",
+   "n": 288,
+   "mean_diff": 0.179525,
+   "ci95": [
+    0.156904,
+    0.202146
+   ],
+   "p": 0.0,
+   "sesoi_lower_clears_0_10": true
+  }
+ ],
+ "ensemble_means": {
+  "human": 0.6886,
+  "restart": 0.6715,
+  "human+restart": 0.706,
+  "human+restart+2x": 0.7427,
+  "diag": 0.9222
+ }
+}

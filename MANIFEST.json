@@ -1,0 +1,24 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr11t",
+ "files": {
+  "KSR11S_TAMPER_RESULTS.json": "85190dfabab7c78d081614ef844f5be71a61a3d775786389cab4a37d9cac0ef4",
+  "KSR11S_PREREGISTRATION.json": "9c5ec6a84a3135c54ae7a3f780438d1ab15dab56dd1a38b001bf561df89af2ef",
+  "KSR11S_FREEZE.json": "cbea2aee35d55491473b88d6c36ddc14b97d3e330822fe1fc8df71edecc2fea8",
+  "KSR11S_REPORT.json": "48cc5e39cad2d24b331aabd9930148aa00c63cdff857170dae51b8f905ee7588",
+  "KSR11T_EXPLORATORY_ENSEMBLE.json": "612a56b0d13633d8432c7d929a9af85680e77e0ebe84e6b938ba8ed6f2194bcc",
+  "KSR11S_VERIFICATION_RESULTS.json": "d47109a822d6fbf9ab6924706dd9251cde1a0b6c88ec17027a3c0217379e4a17",
+  "KSR11S_HYPOTHESES.json": "9c5ec6a84a3135c54ae7a3f780438d1ab15dab56dd1a38b001bf561df89af2ef",
+  "KSR11S_ROWS.json": "01d9f4d9b0397fe11b8bfe6b71e542ae46a72ae72bc744a2da9329b25cd3f8cd",
+  "bundle/KSR11S_PREREGISTRATION.json": "9c5ec6a84a3135c54ae7a3f780438d1ab15dab56dd1a38b001bf561df89af2ef",
+  "bundle/VERIFICATION_RESULTS.json": "d47109a822d6fbf9ab6924706dd9251cde1a0b6c88ec17027a3c0217379e4a17",
+  "bundle/KSR11S_FREEZE.json": "cbea2aee35d55491473b88d6c36ddc14b97d3e330822fe1fc8df71edecc2fea8",
+  "bundle/KSR11S_REPORT.json": "48cc5e39cad2d24b331aabd9930148aa00c63cdff857170dae51b8f905ee7588",
+  "bundle/MANIFEST.json": "75d844aab8ccee269c14fa58cc1c1da8ffd5c843138e4e113a2aa93dc335176e",
+  "bundle/verify_ksr11s_offline.py": "18e97a9b53f6492194b6ad1fc207d09e44e38179ad3036b1c8a0f5e727b3a045",
+  "bundle/KSR11S_REPORT.md": "30a5ed8b2e537d11bb5eb404962c9e8be537f0cd08cdccdda9b29d7f887c41c1",
+  "bundle/MERKLE_ROOT.txt": "9180339af855874ce81c0d7177cc5344834346c6da60c61b9f35d5d1ed96e6d5",
+  "bundle/KSR11S_ROWS.json": "01d9f4d9b0397fe11b8bfe6b71e542ae46a72ae72bc744a2da9329b25cd3f8cd"
+ },
+ "count": 17
+}
